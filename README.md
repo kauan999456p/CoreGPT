@@ -1,0 +1,2 @@
+# CoreGPT
+A local AI(RAM MIN:18GB DDR3)
